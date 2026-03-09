@@ -96,7 +96,7 @@ contract EvictionVaultTest is Test {
         assertTrue(vault.isPaused());
     }
 
-    // ==================== Test 7: Multisig Transaction Submission ====================
+    // Multisig Transaction Submission
 
     function test_MultisigTransactionSubmission() public {
         address target = address(0x1234);
